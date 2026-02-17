@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VSCode
+.vscode/
+
+# Data files (no subir data pesada)
+data/bronze/
+data/silver/
+data/gold/
+
+# SQL Server backups
+*.bak
